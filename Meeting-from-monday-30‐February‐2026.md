@@ -10,6 +10,6 @@ This week I focused on section 3 and getting everything in the document ready so
 
 Santiago Arellano
 
-This week we started coding. I did the distribution of the UH in the backlog.
+This week we started coding. I did the distribution of the user stories in the backlog.
 
 ***
