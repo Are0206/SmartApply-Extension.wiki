@@ -8,4 +8,9 @@ This week I was working on the Excel file where I filled in all the fields and a
 
 ***
 
+Santiago Arellano Lopez
+
+This week I did the class diagram to start planning the architecture of our program.
+
+***
 
