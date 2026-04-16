@@ -8,3 +8,5 @@ This week I completed my second assigned user story, and it went very well. I wa
 
 ***
 This week I finished coding my two user stories. Everything in the document is good. The code does all that is required.
+
+***
